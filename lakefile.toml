@@ -1,0 +1,13 @@
+name = "lean_projects"
+version = "0.1.0"
+defaultTargets = ["induction"]
+
+[[lean_lib]]
+name = "Induction"
+
+[[lean_lib]]
+name = "Algebra"
+
+[[lean_exe]]
+name = "induction"
+root = "Main"
