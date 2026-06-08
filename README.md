@@ -27,7 +27,8 @@ Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). 
 ```bash
 git clone <repo-url>
 cd <repo>
-lake update   # downloads dependencies and prebuilt Mathlib cache
+lake exe cache get   # fetches the pinned dependencies and the prebuilt Mathlib cache
+lake build           # checks every module
 ```
 
 Open any `.lean` file in VS Code with the [Lean 4 extension](https://marketplace.visualstudio.com/items?itemName=leanprover.lean4) to start exploring interactively.
