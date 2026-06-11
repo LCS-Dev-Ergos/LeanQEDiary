@@ -4,18 +4,18 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 
 ## Contents
 
-| File                                                         | Description                                                                           |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| [Induction/GaussSum.lean](Induction/GaussSum.lean)           | Gauss's theorem: `2 * sum n = n * (n + 1)`, proved by induction using Mathlib tactics |
-| [Induction/GaussSumBasic.lean](Induction/GaussSumBasic.lean) | Same theorem, proved using only the Lean 4 standard library (no Mathlib)              |
-| [Algebra/Groups.lean](Algebra/Groups.lean)                   | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
+| File                                                                                 | Description                                                                           |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
+| [LeanQEDiary/Induction/GaussSum.lean](LeanQEDiary/Induction/GaussSum.lean)           | Gauss's theorem: `2 * sum n = n * (n + 1)`, proved by induction using Mathlib tactics |
+| [LeanQEDiary/Induction/GaussSumBasic.lean](LeanQEDiary/Induction/GaussSumBasic.lean) | Same theorem, proved using only the Lean 4 standard library (no Mathlib)              |
+| [LeanQEDiary/Algebra/Groups.lean](LeanQEDiary/Algebra/Groups.lean)                   | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
 
 ## Topics Covered
 
 - Recursive definitions with pattern matching
 - Mathematical induction (`induction ... with`)
 - Step-by-step proofs with `calc` blocks
-- Tactics: `rfl`, `ring`, `simp`, `rw`, `exact`, `cases`, `contradiction`, `norm_num`
+- Tactics: `rfl`, `ring`, `simp`, `rw`, `exact`, `cases`, `contradiction`, `norm_num`, `decide`, `group`
 - Auxiliary lemmas and theorems
 - Lean 4 without Mathlib vs. with Mathlib
 - Group theory: `Group` typeclass, cancellation, modular arithmetic

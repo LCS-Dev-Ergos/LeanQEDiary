@@ -1,6 +1,6 @@
-name = "lean_projects"
+name = "LeanQEDiary"
 version = "0.1.0"
-defaultTargets = ["Induction", "Algebra"]
+defaultTargets = ["LeanQEDiary"]
 
 # This revision requires the Lean version in `lean-toolchain`.
 [[require]]
@@ -8,15 +8,7 @@ name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "400c83017d6697961cad96810689f6faa4581edc"
 
-# The globs build every module of a library, including those its root does not import.
+# The glob builds every module, including any that `LeanQEDiary.lean` does not import.
 [[lean_lib]]
-name = "Induction"
-globs = ["Induction.*"]
-
-[[lean_lib]]
-name = "Algebra"
-globs = ["Algebra.*"]
-
-[[lean_exe]]
-name = "induction"
-root = "Main"
+name = "LeanQEDiary"
+globs = ["LeanQEDiary.*"]
