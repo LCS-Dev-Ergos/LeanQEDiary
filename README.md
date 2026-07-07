@@ -11,6 +11,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/Induction/Structural.lean](LeanQEDiary/Induction/Structural.lean)       | Structural induction on lists and binary trees, without Mathlib                       |
 | [LeanQEDiary/Induction/WellOrdering.lean](LeanQEDiary/Induction/WellOrdering.lean)   | Strong induction, the well-ordering principle, existence of prime divisors            |
 | [LeanQEDiary/Algebra/Groups.lean](LeanQEDiary/Algebra/Groups.lean)                   | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
+| [LeanQEDiary/Algebra/Homomorphisms.lean](LeanQEDiary/Algebra/Homomorphisms.lean)     | Kernels, injectivity, the first isomorphism theorem                                   |
 
 ## Topics Covered
 
@@ -20,7 +21,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Tactics: `rfl`, `ring`, `simp`, `rw`, `exact`, `cases`, `contradiction`, `norm_num`, `decide`, `group`
 - Auxiliary lemmas and theorems
 - Lean 4 without Mathlib vs. with Mathlib
-- Group theory: `Group` typeclass, cancellation, modular arithmetic
+- Group theory: `Group` typeclass, cancellation, modular arithmetic, homomorphisms, quotients
 
 ## Setup
 
