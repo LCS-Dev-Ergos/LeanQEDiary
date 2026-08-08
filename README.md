@@ -13,6 +13,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/Algebra/Groups.lean](LeanQEDiary/Algebra/Groups.lean)                   | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
 | [LeanQEDiary/Algebra/Homomorphisms.lean](LeanQEDiary/Algebra/Homomorphisms.lean)     | Kernels, injectivity, the first isomorphism theorem                                   |
 | [LeanQEDiary/Algebra/Actions.lean](LeanQEDiary/Algebra/Actions.lean)                 | Lagrange's theorem and the orbit-stabilizer theorem                                   |
+| [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)     | The Eckmann-Hilton argument                                                           |
 
 ## Topics Covered
 
