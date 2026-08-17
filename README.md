@@ -14,6 +14,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/Algebra/Homomorphisms.lean](LeanQEDiary/Algebra/Homomorphisms.lean)     | Kernels, injectivity, the first isomorphism theorem                                   |
 | [LeanQEDiary/Algebra/Actions.lean](LeanQEDiary/Algebra/Actions.lean)                 | Lagrange's theorem and the orbit-stabilizer theorem                                   |
 | [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)     | The Eckmann-Hilton argument                                                           |
+| [LeanQEDiary/Topology/Continuity.lean](LeanQEDiary/Topology/Continuity.lean)         | Continuous images of compact and connected sets, compact-to-Hausdorff bijections      |
 
 ## Topics Covered
 
@@ -24,6 +25,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Auxiliary lemmas and theorems
 - Lean 4 without Mathlib vs. with Mathlib
 - Group theory: `Group` typeclass, cancellation, modular arithmetic, homomorphisms, quotients, actions
+- Topology: compactness, connectedness
 
 ## Setup
 
