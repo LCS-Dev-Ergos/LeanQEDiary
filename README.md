@@ -15,6 +15,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/Algebra/Actions.lean](LeanQEDiary/Algebra/Actions.lean)                 | Lagrange's theorem and the orbit-stabilizer theorem                                   |
 | [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)     | The Eckmann-Hilton argument                                                           |
 | [LeanQEDiary/Topology/Continuity.lean](LeanQEDiary/Topology/Continuity.lean)         | Continuous images of compact and connected sets, compact-to-Hausdorff bijections      |
+| [LeanQEDiary/Topology/Connectedness.lean](LeanQEDiary/Topology/Connectedness.lean)   | Path-connected spaces are connected; `ℝ` and `ℝ × ℝ` are not homeomorphic             |
 
 ## Topics Covered
 
