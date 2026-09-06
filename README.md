@@ -16,6 +16,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)     | The Eckmann-Hilton argument                                                           |
 | [LeanQEDiary/Topology/Continuity.lean](LeanQEDiary/Topology/Continuity.lean)         | Continuous images of compact and connected sets, compact-to-Hausdorff bijections      |
 | [LeanQEDiary/Topology/Connectedness.lean](LeanQEDiary/Topology/Connectedness.lean)   | Path-connected spaces are connected; `ℝ` and `ℝ × ℝ` are not homeomorphic             |
+| [LeanQEDiary/Topology/Homotopy.lean](LeanQEDiary/Topology/Homotopy.lean)             | Straight-line homotopies, contractible and simply connected spaces                    |
 
 ## Topics Covered
 
@@ -26,7 +27,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Auxiliary lemmas and theorems
 - Lean 4 without Mathlib vs. with Mathlib
 - Group theory: `Group` typeclass, cancellation, modular arithmetic, homomorphisms, quotients, actions
-- Topology: compactness, connectedness
+- Topology: compactness, connectedness, homotopy
 
 ## Setup
 

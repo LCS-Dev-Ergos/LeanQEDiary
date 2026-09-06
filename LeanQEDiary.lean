@@ -10,3 +10,4 @@ public import LeanQEDiary.Induction.Structural
 public import LeanQEDiary.Induction.WellOrdering
 public import LeanQEDiary.Topology.Connectedness
 public import LeanQEDiary.Topology.Continuity
+public import LeanQEDiary.Topology.Homotopy
