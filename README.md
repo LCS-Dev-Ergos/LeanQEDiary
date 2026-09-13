@@ -4,19 +4,20 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 
 ## Contents
 
-| File                                                                                 | Description                                                                           |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| [LeanQEDiary/Induction/GaussSum.lean](LeanQEDiary/Induction/GaussSum.lean)           | Gauss's theorem: `2 * sum n = n * (n + 1)`, proved by induction using Mathlib tactics |
-| [LeanQEDiary/Induction/GaussSumBasic.lean](LeanQEDiary/Induction/GaussSumBasic.lean) | Same theorem, proved using only the Lean 4 standard library (no Mathlib)              |
-| [LeanQEDiary/Induction/Structural.lean](LeanQEDiary/Induction/Structural.lean)       | Structural induction on lists and binary trees, without Mathlib                       |
-| [LeanQEDiary/Induction/WellOrdering.lean](LeanQEDiary/Induction/WellOrdering.lean)   | Strong induction, the well-ordering principle, existence of prime divisors            |
-| [LeanQEDiary/Algebra/Groups.lean](LeanQEDiary/Algebra/Groups.lean)                   | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
-| [LeanQEDiary/Algebra/Homomorphisms.lean](LeanQEDiary/Algebra/Homomorphisms.lean)     | Kernels, injectivity, the first isomorphism theorem                                   |
-| [LeanQEDiary/Algebra/Actions.lean](LeanQEDiary/Algebra/Actions.lean)                 | Lagrange's theorem and the orbit-stabilizer theorem                                   |
-| [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)     | The Eckmann-Hilton argument                                                           |
-| [LeanQEDiary/Topology/Continuity.lean](LeanQEDiary/Topology/Continuity.lean)         | Continuous images of compact and connected sets, compact-to-Hausdorff bijections      |
-| [LeanQEDiary/Topology/Connectedness.lean](LeanQEDiary/Topology/Connectedness.lean)   | Path-connected spaces are connected; `ℝ` and `ℝ × ℝ` are not homeomorphic             |
-| [LeanQEDiary/Topology/Homotopy.lean](LeanQEDiary/Topology/Homotopy.lean)             | Straight-line homotopies, contractible and simply connected spaces                    |
+| File                                                                                                       | Description                                                                           |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| [LeanQEDiary/Induction/GaussSum.lean](LeanQEDiary/Induction/GaussSum.lean)                                 | Gauss's theorem: `2 * sum n = n * (n + 1)`, proved by induction using Mathlib tactics |
+| [LeanQEDiary/Induction/GaussSumBasic.lean](LeanQEDiary/Induction/GaussSumBasic.lean)                       | Same theorem, proved using only the Lean 4 standard library (no Mathlib)              |
+| [LeanQEDiary/Induction/Structural.lean](LeanQEDiary/Induction/Structural.lean)                             | Structural induction on lists and binary trees, without Mathlib                       |
+| [LeanQEDiary/Induction/WellOrdering.lean](LeanQEDiary/Induction/WellOrdering.lean)                         | Strong induction, the well-ordering principle, existence of prime divisors            |
+| [LeanQEDiary/Algebra/Groups.lean](LeanQEDiary/Algebra/Groups.lean)                                         | Introduction to group theory: basic properties, ℤ, ZMod, abelian groups               |
+| [LeanQEDiary/Algebra/Homomorphisms.lean](LeanQEDiary/Algebra/Homomorphisms.lean)                           | Kernels, injectivity, the first isomorphism theorem                                   |
+| [LeanQEDiary/Algebra/Actions.lean](LeanQEDiary/Algebra/Actions.lean)                                       | Lagrange's theorem and the orbit-stabilizer theorem                                   |
+| [LeanQEDiary/Algebra/EckmannHilton.lean](LeanQEDiary/Algebra/EckmannHilton.lean)                           | The Eckmann-Hilton argument                                                           |
+| [LeanQEDiary/Topology/Continuity.lean](LeanQEDiary/Topology/Continuity.lean)                               | Continuous images of compact and connected sets, compact-to-Hausdorff bijections      |
+| [LeanQEDiary/Topology/Connectedness.lean](LeanQEDiary/Topology/Connectedness.lean)                         | Path-connected spaces are connected; `ℝ` and `ℝ × ℝ` are not homeomorphic             |
+| [LeanQEDiary/Topology/Homotopy.lean](LeanQEDiary/Topology/Homotopy.lean)                                   | Straight-line homotopies, contractible and simply connected spaces                    |
+| [LeanQEDiary/AlgebraicTopology/FundamentalGroup.lean](LeanQEDiary/AlgebraicTopology/FundamentalGroup.lean) | Induced maps on `π₁`, invariance under homeomorphism, retracts                        |
 
 ## Topics Covered
 
@@ -28,6 +29,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Lean 4 without Mathlib vs. with Mathlib
 - Group theory: `Group` typeclass, cancellation, modular arithmetic, homomorphisms, quotients, actions
 - Topology: compactness, connectedness, homotopy
+- Algebraic topology: fundamental group
 
 ## Setup
 

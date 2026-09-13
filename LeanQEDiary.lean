@@ -4,6 +4,7 @@ public import LeanQEDiary.Algebra.Actions
 public import LeanQEDiary.Algebra.EckmannHilton
 public import LeanQEDiary.Algebra.Groups
 public import LeanQEDiary.Algebra.Homomorphisms
+public import LeanQEDiary.AlgebraicTopology.FundamentalGroup
 public import LeanQEDiary.Induction.GaussSum
 public import LeanQEDiary.Induction.GaussSumBasic
 public import LeanQEDiary.Induction.Structural
