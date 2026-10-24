@@ -11,6 +11,7 @@ public import LeanQEDiary.Induction.GaussSum
 public import LeanQEDiary.Induction.GaussSumBasic
 public import LeanQEDiary.Induction.Structural
 public import LeanQEDiary.Induction.WellOrdering
+public import LeanQEDiary.Topology.Circle
 public import LeanQEDiary.Topology.Connectedness
 public import LeanQEDiary.Topology.Continuity
 public import LeanQEDiary.Topology.Homotopy
