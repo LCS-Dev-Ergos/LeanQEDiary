@@ -21,6 +21,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/AlgebraicTopology/FundamentalGroup.lean](LeanQEDiary/AlgebraicTopology/FundamentalGroup.lean) | Induced maps on `π₁`, invariance under homeomorphism, retracts |
 | [LeanQEDiary/AlgebraicTopology/Product.lean](LeanQEDiary/AlgebraicTopology/Product.lean) | `π₁(X × Y) ≃* π₁(X) × π₁(Y)` |
 | [LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean](LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean) | The fundamental group of a topological group is abelian |
+| [LeanQEDiary/AlgebraicTopology/Circle.lean](LeanQEDiary/AlgebraicTopology/Circle.lean) | The circle is not simply connected; the fundamental group of the torus |
 
 ## Topics Covered
 

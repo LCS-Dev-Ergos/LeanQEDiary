@@ -4,6 +4,7 @@ public import LeanQEDiary.Algebra.Actions
 public import LeanQEDiary.Algebra.EckmannHilton
 public import LeanQEDiary.Algebra.Groups
 public import LeanQEDiary.Algebra.Homomorphisms
+public import LeanQEDiary.AlgebraicTopology.Circle
 public import LeanQEDiary.AlgebraicTopology.FundamentalGroup
 public import LeanQEDiary.AlgebraicTopology.Product
 public import LeanQEDiary.AlgebraicTopology.TopologicalGroup
