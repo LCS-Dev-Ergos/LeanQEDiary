@@ -22,6 +22,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/AlgebraicTopology/Product.lean](LeanQEDiary/AlgebraicTopology/Product.lean) | `π₁(X × Y) ≃* π₁(X) × π₁(Y)` |
 | [LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean](LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean) | The fundamental group of a topological group is abelian |
 | [LeanQEDiary/AlgebraicTopology/Circle.lean](LeanQEDiary/AlgebraicTopology/Circle.lean) | The circle is not simply connected; the fundamental group of the torus |
+| [LeanQEDiary/AlgebraicTopology/Covering.lean](LeanQEDiary/AlgebraicTopology/Covering.lean) | Covering maps: injectivity on `π₁`, monodromy, number of sheets |
 
 ## Topics Covered
 
@@ -33,7 +34,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Lean 4 without Mathlib vs. with Mathlib
 - Group theory: `Group` typeclass, cancellation, modular arithmetic, homomorphisms, quotients, actions
 - Topology: compactness, connectedness, quotients, homotopy
-- Algebraic topology: fundamental group
+- Algebraic topology: fundamental group, covering maps, monodromy
 
 ## Setup
 
