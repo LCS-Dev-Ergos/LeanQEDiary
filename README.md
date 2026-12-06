@@ -23,6 +23,7 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 | [LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean](LeanQEDiary/AlgebraicTopology/TopologicalGroup.lean) | The fundamental group of a topological group is abelian |
 | [LeanQEDiary/AlgebraicTopology/Circle.lean](LeanQEDiary/AlgebraicTopology/Circle.lean) | The circle is not simply connected; the fundamental group of the torus |
 | [LeanQEDiary/AlgebraicTopology/Covering.lean](LeanQEDiary/AlgebraicTopology/Covering.lean) | Covering maps: injectivity on `π₁`, monodromy, number of sheets |
+| [LeanQEDiary/AlgebraicTopology/Brouwer.lean](LeanQEDiary/AlgebraicTopology/Brouwer.lean) | The no-retraction theorem and Brouwer's fixed point theorem for the disk |
 
 ## Topics Covered
 
