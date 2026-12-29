@@ -37,6 +37,16 @@ A personal collection of exercises and formal proofs written in [Lean 4](https:/
 - Topology: compactness, connectedness, quotients, homotopy
 - Algebraic topology: fundamental group, covering maps, monodromy
 
+## Documentation
+
+| Guide | Contents |
+| --- | --- |
+| [Setup Guide](Docs/Setup-Guide.md) | Installation, project layout, upgrading Lean and Mathlib |
+| [InfoView and Tactics](Docs/InfoView-And-Tactics.md) | Reading the proof state, choosing tactics, checking axioms |
+| [Navigating Mathlib](Docs/Navigating-Mathlib.md) | Finding lemmas, naming conventions, imports |
+| [Cache and Troubleshooting](Docs/Cache-And-Troubleshooting.md) | Mathlib cache, editor problems, common errors |
+| [Mathematical Symbols](Docs/Lean_Math_Symbols.md) | Unicode input |
+
 ## Setup
 
 Requires [elan](https://github.com/leanprover/elan) (the Lean version manager). The correct toolchain is picked up automatically from `lean-toolchain`.
