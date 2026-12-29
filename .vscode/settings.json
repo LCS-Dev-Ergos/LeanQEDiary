@@ -1,0 +1,13 @@
+{
+  "editor.rulers": [80, 120],
+  "search.exclude": {
+    "**/.lake": true
+  },
+  "files.watcherExclude": {
+    "**/.lake/build/**": true,
+    "**/.lake/packages/**": true
+  },
+  "files.exclude": {
+    "**/.lake/build": true
+  }
+}
